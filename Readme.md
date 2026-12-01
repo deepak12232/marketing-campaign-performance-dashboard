@@ -194,7 +194,7 @@ It can help stakeholders:
 
 ## 👨‍💻 Author
 
-**Anish Raj**
+**Deepak Chandravanshi**
 
 Aspiring Data Analyst passionate about transforming data into meaningful business insights using Power BI, SQL, Excel, and Python.
 
